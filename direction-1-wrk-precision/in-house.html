@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HireOne — Turn Hiring Volume Into Better Hiring Decisions</title>
+  <meta name="description" content="One workspace to screen candidates, identify stronger matches, coordinate interviews, and keep hiring moving — without burying your HR team in manual work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600;700&family=Funnel+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a href="in-house.html" class="nav__logo">
+        <span class="nav__mark" aria-hidden="true">H</span>
+        <span>HireOne</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a class="nav__link" href="#volume">Volume</a>
+        <a class="nav__link" href="#shortlisting">Shortlisting</a>
+        <a class="nav__link" href="#workflow">Workflow</a>
+        <a class="nav__link" href="#signals">Signals</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__link" href="index.html">For Agencies</a>
+        <button type="button" class="btn btn--primary btn--sm" data-modal-open="demo">Book a Demo</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO COLLAGE -->
+    <section class="hero-collage" data-enter>
+      <div class="wrap hero-collage__grid">
+        <div>
+          <p class="hero__kicker e-in">AI-POWERED RECRUITMENT SOFTWARE</p>
+          <h1 class="hero__h1 e-in">Turn Hiring Volume Into Better Hiring Decisions</h1>
+          <p class="hero__sub e-in">One workspace to screen candidates, identify stronger matches, coordinate interviews, and keep hiring moving — without burying your HR team in manual work.</p>
+          <div class="btn-row e-in">
+            <button type="button" class="btn btn--primary btn--lg" data-modal-open="demo">Book a Demo</button>
+          </div>
+        </div>
+
+        <div class="hero__art e-in" aria-label="HireOne talent acquisition window">
+          <div class="d-win">
+            <div class="d-win__bar">
+              <span class="d-win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>HireOne · Engineering / Staff Backend Engineer</span>
+            </div>
+            <div class="d-win__body">
+              <div class="d-side" role="tablist" aria-label="Filter candidates">
+                <button type="button" class="d-side__btn is-on" data-win-filter="shortlist">Shortlist (3)</button>
+                <button type="button" class="d-side__btn" data-win-filter="all">Gaps Caught (4)</button>
+                <button type="button" class="d-side__btn" data-win-filter="shortlist">Video Screen</button>
+                <button type="button" class="d-side__btn" data-win-filter="shortlist">Manager Brief</button>
+              </div>
+              <div class="d-main">
+                <div class="d-main__head">
+                  <span>Focused Shortlist</span>
+                  <span class="mono" style="color:var(--muted);font-size:0.74rem;">248 → 4 ready</span>
+                </div>
+                <div class="d-row" data-tier="shortlist">
+                  <span class="d-avatar">ER</span>
+                  <div><strong>Elena Rostova</strong><small>Distributed systems · 9 yrs</small></div>
+                  <span class="d-tag d-tag--ok">Strong fit</span>
+                </div>
+                <div class="d-row" data-tier="shortlist">
+                  <span class="d-avatar">MV</span>
+                  <div><strong>Marcus Vance</strong><small>High-throughput APIs · 8 yrs</small></div>
+                  <span class="d-tag d-tag--ok">Aligned</span>
+                </div>
+                <div class="d-row" data-tier="shortlist">
+                  <span class="d-avatar">SA</span>
+                  <div><strong>Sana Al-Mansoor</strong><small>Cloud architecture · 7 yrs</small></div>
+                  <span class="d-tag d-tag--ok">Scheduled</span>
+                </div>
+                <div class="d-row" data-tier="all" hidden>
+                  <span class="d-avatar">—</span>
+                  <div><strong>Applicant #184</strong><small>Missing DB scaling requirement</small></div>
+                  <span class="d-tag d-tag--warn">Gap caught</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ly-float-note" aria-hidden="true">
+            <div class="d-note__line"><i>✓</i><span><b>Manager brief</b> replaces 20-CV inbox</span></div>
+            <div class="d-note__line"><i>✓</i><span><b>Why they match</b> attached to every profile</span></div>
+            <div class="d-note__line"><i class="warn">!</i><span><b>Missing criteria</b> caught before interviews</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="section" id="volume">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Too Many Applications. Not Enough Hiring Capacity.</h2>
+          <p>Getting applicants is rarely the hardest part. The real challenge begins after they apply.</p>
+          <p>HireOne gives your talent acquisition team a smarter way to manage that workload — without turning every new vacancy into more administrative work.</p>
+        </div>
+        <div class="pressure-4">
+          <div class="pressure-tile">Hundreds of resumes need to be reviewed.</div>
+          <div class="pressure-tile">Hiring managers need shortlists.</div>
+          <div class="pressure-tile">Candidates need updates.</div>
+          <div class="pressure-tile">Interviews need coordination.</div>
+          <div class="pressure-tile pressure-tile--accent" style="grid-column:1 / -1;">And critical roles still need to be filled on time.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="section section--stone" id="shortlisting">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Find the Candidates Worth Your Team's Time</h2>
+          <p>Your recruiters shouldn't have to read every resume to discover the few candidates worth interviewing. HireOne helps evaluate candidates against the role and brings stronger-fit profiles to the surface earlier.</p>
+        </div>
+
+        <div class="open-cards">
+          <article class="inset-card">
+            <div class="inset-card__stat">Know Who to Review First</div>
+            <p class="inset-card__desc">Prioritize candidates based on skills, experience, and role requirements.</p>
+            <div class="inset-panel">
+              <div class="mini-receipt">
+                <div class="mini-receipt__row"><span>Elena Rostova</span><b style="color:var(--accent);">#1 Priority</b></div>
+                <div class="mini-receipt__row"><span>Marcus Vance</span><b>#2 Priority</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="inset-card">
+            <div class="inset-card__stat">Understand Why They Match</div>
+            <p class="inset-card__desc">Get clearer candidate insights instead of relying on a score with no context.</p>
+            <div class="inset-panel">
+              <div class="mini-receipt">
+                <div class="mini-receipt__row"><span>Role criteria</span><b style="color:var(--accent);">Verified</b></div>
+                <div class="mini-receipt__row"><span>Evidence summary</span><b>Attached</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="inset-card">
+            <div class="inset-card__stat">Catch Gaps Earlier</div>
+            <p class="inset-card__desc">Identify missing requirements or potential concerns before valuable interview time is spent.</p>
+            <div class="inset-panel">
+              <div class="mini-receipt">
+                <div class="mini-receipt__row"><span>Missing skill check</span><b style="color:var(--warn);">Flagged early</b></div>
+                <div class="mini-receipt__row"><span>Interview saved</span><b>Pre-screened</b></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p style="margin-top:26px;font-weight:600;">From a pile of applications to a focused shortlist.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4 & 5 -->
+    <section class="section">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Give Hiring Managers a Shortlist — Not Another Inbox</h2>
+          <p>Hiring managers don't need twenty resumes. They need confidence that the people they're reviewing are worth their time. HireOne helps recruiters bring more context into every shortlist so managers can spend less time sorting profiles and more time evaluating the people who could actually join their team.</p>
+        </div>
+
+        <div class="counters-4" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:76px;">
+          <div class="counter-item"><span class="counter-item__n">01</span><h3>Less CV back-and-forth.</h3></div>
+          <div class="counter-item"><span class="counter-item__n">02</span><h3>Fewer irrelevant interviews.</h3></div>
+          <div class="counter-item"><span class="counter-item__n">03</span><h3>Faster hiring-manager decisions.</h3></div>
+        </div>
+
+        <div class="s-head">
+          <h2>Less Reading. More Recruiting.</h2>
+          <p>Candidate information quickly becomes fragmented across resumes, notes, assessments, interview responses, and recruiter conversations. HireOne helps bring that information together so your team can understand the candidate without repeatedly digging through documents.</p>
+        </div>
+
+        <div class="pipe-board">
+          <div class="pipe-stage">
+            <div class="pipe-col is-highlight"><h3>Candidate Insights</h3><p>Quickly understand experience, strengths, and role alignment.</p></div>
+            <div class="pipe-col"><h3>AI Video Screening</h3><p>Gather deeper candidate responses before committing to live interviews.</p></div>
+            <div class="pipe-col"><h3>Structured Evaluation</h3><p>Give recruiters more information to support the next hiring decision.</p></div>
+          </div>
+        </div>
+        <p style="margin-top:20px;font-weight:600;">Your team spends less time collecting information — and more time acting on it.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 6: WORKFLOW + PHOTO -->
+    <section class="section section--stone" id="workflow">
+      <div class="wrap split-photo">
+        <div>
+          <div class="s-head" style="margin-bottom:24px;">
+            <h2>Keep Great Candidates Moving</h2>
+            <p>Strong candidates don't stay available forever. Every unnecessary delay between application, screening, feedback, and interview creates another opportunity for them to move elsewhere. HireOne helps remove friction from the recruitment journey.</p>
+          </div>
+          <ol class="steps-v">
+            <li><span class="steps-v__n">01</span><h3>Application</h3></li>
+            <li><span class="steps-v__n">02</span><h3>AI Screening</h3></li>
+            <li><span class="steps-v__n">03</span><h3>Recruiter Review</h3></li>
+            <li><span class="steps-v__n">04</span><h3>Video Screening</h3></li>
+            <li><span class="steps-v__n">05</span><h3>Interview Scheduling</h3></li>
+            <li><span class="steps-v__n">06</span><h3>Hiring Decision</h3></li>
+          </ol>
+          <p style="margin-top:20px;font-weight:600;">Fewer handoffs. Fewer delays. A clearer path from applicant to hire.</p>
+        </div>
+
+        <div class="photo-frame">
+          <img src="assets/img/photo-d183.webp" srcset="assets/img/photo-d183-500.webp 500w, assets/img/photo-d183-960.webp 960w, assets/img/photo-d183.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Open notebook and pencil on a wooden desk representing structured hiring decisions" loading="lazy" decoding="async" data-source="library-057" data-subject="desk">
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: ONE PLACE -->
+    <section class="section">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Stop Running Recruitment Across Five Different Places</h2>
+          <p>A resume in one tab. Interview notes somewhere else. A spreadsheet tracking progress. Calendar messages for scheduling. Emails asking managers for feedback. Hiring becomes difficult to control when the process is scattered. HireOne brings the core recruitment workflow together in one place.</p>
+        </div>
+
+        <div class="app-showcase" data-app-showcase>
+          <div class="app-showcase__tabs" role="tablist" aria-label="Unified workflow modules">
+            <button type="button" class="mod-pill" role="tab" aria-selected="true" data-mod="applications">Applications</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="candidate-screening">Candidate Screening</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="ai-ranking">AI Ranking</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="candidate-insights">Candidate Insights</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="video-interviews">Video Interviews</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="interview-scheduling">Interview Scheduling</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="communication">Communication</button>
+            <button type="button" class="mod-pill" role="tab" aria-selected="false" data-mod="recruitment-analytics">Recruitment Analytics</button>
+          </div>
+          <div class="app-showcase__body" role="tabpanel" aria-live="polite">
+            <div>
+              <h3 data-mod-title>Applications</h3>
+              <p data-mod-desc>Capture, organize, and track every applicant across active roles in a single structured intake stream.</p>
+            </div>
+            <div class="app-showcase__cards" data-mod-cards>
+              <div class="app-showcase__card"><strong>Centralized intake</strong><span>All channels feed directly into one role pipeline.</span></div>
+              <div class="app-showcase__card"><strong>Zero manual sorting</strong><span>Profiles are structured automatically as they arrive.</span></div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:20px;font-weight:600;">One hiring workflow your recruitment team can actually manage.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 8, 9, 10 -->
+    <section class="section section--stone" id="signals">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Know Where Hiring Is Slowing Down</h2>
+          <p>Recruitment leaders shouldn't have to rely on status meetings to understand whether hiring is working. HireOne helps create visibility across your recruitment activity so you can identify where candidates are progressing — and where they are getting stuck. Monitor the business signals that matter:</p>
+        </div>
+
+        <div class="signals-5">
+          <div class="sig-box"><span>01</span><h3>Time-to-Shortlist</h3><p>How quickly are qualified candidates being identified?</p></div>
+          <div class="sig-box"><span>02</span><h3>Pipeline Movement</h3><p>Where are candidates slowing down or dropping out?</p></div>
+          <div class="sig-box"><span>03</span><h3>Source Effectiveness</h3><p>Which channels are bringing candidates worth progressing?</p></div>
+          <div class="sig-box"><span>04</span><h3>Hiring Activity</h3><p>How efficiently is your recruitment team moving roles forward?</p></div>
+          <div class="sig-box"><span>05</span><h3>Recruiter Capacity</h3><p>Where is hiring demand creating pressure on your team?</p></div>
+        </div>
+        <p style="margin-top:20px;font-weight:600;margin-bottom:76px;">Turn recruitment activity into information you can act on.</p>
+
+        <div class="s-head">
+          <h2>Hiring Should Scale With the Business</h2>
+          <p>Ten open roles are manageable. Then it becomes twenty. Then different departments start hiring simultaneously. More applications arrive. More managers become involved. More coordination is required. Without the right workflow, hiring complexity grows faster than the company. HireOne helps your recruitment operation stay structured as hiring demand increases.</p>
+        </div>
+        <div class="counters-4" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:76px;">
+          <div class="counter-item"><span class="counter-item__n">10 → 20+</span><h3>More roles without more chaos.</h3></div>
+          <div class="counter-item"><span class="counter-item__n">VOLUME</span><h3>More applicants without more screening burden.</h3></div>
+          <div class="counter-item"><span class="counter-item__n">TEAMS</span><h3>More stakeholders without losing visibility.</h3></div>
+        </div>
+
+        <div class="s-head">
+          <h2>Give Recruiters Their Time Back</h2>
+          <p>AI should not replace recruiter judgement. It should remove the work that prevents recruiters from using it. Let HireOne handle more of the repetitive screening and coordination so your team can spend its time where people add the most value:</p>
+        </div>
+        <div class="counters-4" style="grid-template-columns:repeat(5,minmax(0,1fr));">
+          <div class="counter-item"><span class="counter-item__n">✓</span><h3>Understanding the role</h3></div>
+          <div class="counter-item"><span class="counter-item__n">✓</span><h3>Engaging the right talent</h3></div>
+          <div class="counter-item"><span class="counter-item__n">✓</span><h3>Partnering with hiring managers</h3></div>
+          <div class="counter-item"><span class="counter-item__n">✓</span><h3>Evaluating candidates</h3></div>
+          <div class="counter-item"><span class="counter-item__n">✓</span><h3>Closing the right hire</h3></div>
+        </div>
+        <p style="margin-top:22px;font-weight:600;">Let AI handle the volume. Let your team make the decision.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing-light">
+    <div class="wrap">
+      <div class="closing-light__cta">
+        <h2>Build a Hiring Process People Can Actually Move Through</h2>
+        <p>Better recruitment isn't about adding more steps. It's about removing unnecessary ones. HireOne helps HR teams create a hiring process that is easier to manage internally and easier for candidates to move through.</p>
+        <div class="btn-row" style="margin-top:20px;">
+          <button type="button" class="btn btn--primary btn--lg" data-modal-open="demo">Book a Demo</button>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <a href="in-house.html" class="nav__logo" style="margin-bottom:10px;"><span class="nav__mark" aria-hidden="true">H</span><span>HireOne</span></a>
+          <p style="font-size:0.86rem;color:var(--muted);">AI-powered recruitment workspace built for agencies and talent teams.</p>
+        </div>
+        <div>
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="index.html">For Recruitment Agencies</a></li>
+            <li><a href="in-house.html">For HR &amp; Talent Teams</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#shortlisting">Shortlisting</a></li>
+            <li><a href="#workflow">Workflow</a></li>
+            <li><a href="#signals">Signals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Directions</h4>
+          <ul>
+            <li><a href="../index.html">← Compare All 3 Directions</a></li>
+            <li><a href="../direction-2-verixa-editorial/in-house.html">Direction 2 · Editorial</a></li>
+            <li><a href="../direction-3-onboard-signal/in-house.html">Direction 3 · Obsidian</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>&copy; 2026 HireOne</span>
+        <span>Photograph: Jan Kahánek (CC0), via Wikimedia Commons</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="cta-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close modal">✕</button>
+      <h2 id="modal-title" style="font-size:1.45rem;margin-bottom:6px;">Book a Demo</h2>
+      <p id="modal-sub" style="font-size:0.9rem;color:var(--muted);">See how HireOne turns hiring volume into better decisions.</p>
+      <form class="form-grid" id="cta-form">
+        <div class="form-field"><label for="lead-name">Full name</label><input id="lead-name" type="text" placeholder="Jordan Taylor" required></div>
+        <div class="form-field"><label for="lead-email">Work email</label><input id="lead-email" type="email" placeholder="jordan@company.com" required></div>
+        <div class="form-field"><label for="lead-team">Team type</label><select id="lead-team"><option value="In-House HR / Talent Acquisition" selected>In-House HR / Talent Acquisition</option><option value="Recruitment Agency">Recruitment Agency</option></select></div>
+        <button type="submit" class="btn btn--primary btn--lg" id="modal-submit-btn">Book a Demo</button>
+      </form>
+      <div class="modal-success" id="modal-success" role="status">
+        <strong id="modal-success-title">Request received</strong>
+        <span id="modal-success-body">We will reach out shortly to schedule your walkthrough.</span>
+        <button type="button" class="btn btn--secondary btn--sm" data-modal-close style="align-self:flex-start;">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

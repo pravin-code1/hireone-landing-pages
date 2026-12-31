@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HireOne — 3 Distinct Landing Page Directions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Funnel+Display:wght@600&family=Instrument+Sans:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #FBFBF9; --surface: #FFFFFF; --ink: #10140F; --muted: #575E55; --border: rgba(16,20,15,0.12); }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Inter', -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 56px 24px 80px; }
+    .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 12px; }
+    h1 { font-family: 'Funnel Display', sans-serif; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.03em; margin: 0 0 12px; line-height: 1.08; }
+    .sub { color: var(--muted); max-width: 64ch; margin: 0 0 40px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), border-color 160ms ease; }
+    .card:hover { transform: translateY(-2px); border-color: #10140F; }
+    .swatch-bar { height: 120px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .swatch-bar--1 { background: radial-gradient(70% 60% at 18% 12%, #FFFFFF, transparent 70%), radial-gradient(60% 50% at 90% 100%, rgba(31,122,77,0.22), transparent 70%), #F0F1ED; border-bottom: 1px solid var(--border); }
+    .swatch-bar--2 { background: #F7F2EA; color: #211C17; border-bottom: 1px solid rgba(33,28,23,0.14); }
+    .swatch-bar--3 { background: radial-gradient(70% 100% at 85% 0%, rgba(143,188,255,0.22), transparent 65%), #0C0D0F; color: #F2F2F0; }
+    .dots { display: flex; gap: 6px; }
+    .dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.14); }
+    .card-body { padding: 22px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+    .card-body p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .links { display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 12px; }
+    .btn { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; border-radius: 8px; font-weight: 600; font-size: 0.88rem; text-decoration: none; border: 1px solid var(--border); color: var(--ink); background: #FBFBF9; transition: background-color 140ms ease, border-color 140ms ease; }
+    .btn:hover { background: #10140F; color: #FFFFFF; border-color: #10140F; }
+    .btn--dark { background: #10140F; color: #FFFFFF; border-color: #10140F; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">HIREONE · THREE DISTINCT UI ARCHITECTURES</div>
+    <h1>Three Completely Different Landing Page Designs</h1>
+    <p class="sub">Each folder is a self-contained plain HTML/CSS/JS implementation with its own visual hierarchy, header, photography/UI craft, and interactive components for both HireOne landing pages.</p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="swatch-bar swatch-bar--1">
+          <div class="dots"><span class="dot" style="background:#FBFBF9"></span><span class="dot" style="background:#F0F1ED"></span><span class="dot" style="background:#1F7A4D"></span><span class="dot" style="background:#10140F"></span></div>
+          <strong style="font-family:'Funnel Display',sans-serif;font-size:1.3rem;">1 · Software Collage</strong>
+        </div>
+        <div class="card-body">
+          <p>Sage-grain collage hero with macOS desktop app window + floating shortlist card, inset-panel metric cards, live pipeline board, and top-tabbed workspace.</p>
+          <div class="links">
+            <a class="btn btn--dark" href="direction-1-wrk-precision/index.html"><span>Page 1 · Recruitment Agencies</span><span>→</span></a>
+            <a class="btn" href="direction-1-wrk-precision/in-house.html"><span>Page 2 · HR &amp; Talent Teams</span><span>→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="swatch-bar swatch-bar--2">
+          <div class="dots"><span class="dot" style="background:#F7F2EA"></span><span class="dot" style="background:#211C17"></span><span class="dot" style="background:#B4532A"></span><span class="dot" style="background:#2F6150"></span></div>
+          <strong style="font-family:'Fraunces',serif;font-size:1.55rem;font-weight:500;">2 · Editorial Studio</strong>
+        </div>
+        <div class="card-body">
+          <p>Fraunces serif + real editorial photography (split photo hero &amp; inline photo-pill headline), alternating horizontal spreads, espresso sequence, accordion, and terracotta close.</p>
+          <div class="links">
+            <a class="btn btn--dark" href="direction-2-verixa-editorial/index.html"><span>Page 1 · Recruitment Agencies</span><span>→</span></a>
+            <a class="btn" href="direction-2-verixa-editorial/in-house.html"><span>Page 2 · HR &amp; Talent Teams</span><span>→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="swatch-bar swatch-bar--3">
+          <div class="dots"><span class="dot" style="background:#0C0D0F"></span><span class="dot" style="background:#16181B"></span><span class="dot" style="background:#8FBCFF"></span><span class="dot" style="background:#34D399"></span></div>
+          <strong style="font-family:'Instrument Sans',sans-serif;font-size:1.3rem;">3 · Obsidian Command</strong>
+        </div>
+        <div class="card-body">
+          <p>Centered dark command window over atmospheric teal-lit horizon, atmospheric telemetry panels, inverted daylight contrast band, and interactive hub diagram.</p>
+          <div class="links">
+            <a class="btn btn--dark" href="direction-3-onboard-signal/index.html"><span>Page 1 · Recruitment Agencies</span><span>→</span></a>
+            <a class="btn" href="direction-3-onboard-signal/in-house.html"><span>Page 2 · HR &amp; Talent Teams</span><span>→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>

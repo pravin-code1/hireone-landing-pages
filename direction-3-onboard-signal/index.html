@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HireOne — Recruitment Software Built for Faster Placements</title>
+  <meta name="description" content="Manage more client requirements without increasing recruiter workload. Screen, shortlist, interview, schedule, and move qualified candidates faster from one recruitment workspace.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="obs-nav">
+    <div class="wrap obs-nav__bar">
+      <a href="index.html" class="obs-logo">
+        <span class="obs-ring" aria-hidden="true"></span>
+        <span>HireOne</span>
+      </a>
+      <nav class="obs-links" aria-label="Main">
+        <a href="#delivery">Delivery</a>
+        <a href="#screening">Screening</a>
+        <a href="#workspace">Workspace</a>
+        <a href="#workflow">Workflow</a>
+      </nav>
+      <div class="obs-actions">
+        <a href="in-house.html" style="font-size:0.86rem;color:var(--muted);">For HR Teams</a>
+        <button type="button" class="btn btn--ghost btn--sm" data-modal-open="trial">Start for Free</button>
+        <button type="button" class="btn btn--white btn--sm" data-modal-open="demo">Book a Demo</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CENTERED HERO + ATMOSPHERIC DARK WINDOW (Relay pattern) -->
+    <section class="hero-centred" data-enter>
+      <div class="wrap">
+        <div class="hero-centred__top">
+          <p class="obs-kicker e-in">AI-POWERED RECRUITMENT SOFTWARE</p>
+          <h1 class="e-in">Recruitment Software Built for Faster Placements</h1>
+          <p class="hero-lead e-in">Manage more client requirements without increasing recruiter workload.</p>
+          <p class="hero-sub e-in">Screen, shortlist, interview, schedule, and move qualified candidates faster — from one recruitment workspace.</p>
+          <div class="btn-row e-in">
+            <button type="button" class="btn btn--white btn--lg" data-modal-open="demo">Book a Demo</button>
+            <button type="button" class="btn btn--ghost btn--lg" data-modal-open="trial">Start for Free</button>
+          </div>
+        </div>
+
+        <div class="hero__window-frame e-in" aria-label="HireOne dark screening command window">
+          <img class="hero__window-bg" src="assets/img/photo-c826.webp" srcset="assets/img/photo-c826-500.webp 500w, assets/img/photo-c826-960.webp 960w, assets/img/photo-c826.webp 1280w" sizes="100vw" width="1280" height="962" alt="" fetchpriority="high" decoding="async" data-source="library-057" data-subject="texture">
+
+          <div class="d-win--dark">
+            <div class="d-win__bar">
+              <strong style="color:#F2F2F0;">Client Mandate #418 · Senior Product Designer</strong>
+              <span style="flex:1;"></span>
+              <span class="mono" style="color:var(--mint);font-size:0.74rem;">142 screened · Top 3 ready</span>
+            </div>
+
+            <div class="d-win__body">
+              <div class="inbox" role="tablist" aria-label="Candidate threads">
+                <button type="button" class="inbox__btn is-on" data-thread="maya">
+                  <span class="inbox__av">ML</span>
+                  <span><b style="display:block;">Maya Lin</b><small>Design systems · 7 yrs</small></span>
+                  <span class="inbox__score">96%</span>
+                </button>
+                <button type="button" class="inbox__btn" data-thread="daniel">
+                  <span class="inbox__av" style="background:var(--mint);">DO</span>
+                  <span><b style="display:block;">Daniel Okafor</b><small>Fintech lead · 6 yrs</small></span>
+                  <span class="inbox__score">92%</span>
+                </button>
+                <button type="button" class="inbox__btn" data-thread="priya">
+                  <span class="inbox__av" style="background:#CBD5E1;">PN</span>
+                  <span><b style="display:block;">Priya Nair</b><small>Enterprise UX · 5 yrs</small></span>
+                  <span class="inbox__score" style="color:var(--accent);">88%</span>
+                </button>
+                <button type="button" class="inbox__btn" data-thread="lucas">
+                  <span class="inbox__av" style="background:#FCD34D;">LM</span>
+                  <span><b style="display:block;">Lucas Meyer</b><small>Agency visual · 4 yrs</small></span>
+                  <span class="inbox__score" style="color:var(--amber);">Gap</span>
+                </button>
+              </div>
+
+              <div class="convo">
+                <div style="display:flex;flex-direction:column;gap:12px;">
+                  <div class="d-msg d-msg--me">
+                    <strong>ROLE EVALUATION</strong>
+                    <span data-thread-q>Screening Maya Lin against Mandate #418 (Senior Product Designer)</span>
+                  </div>
+                  <div class="d-msg">
+                    <strong>CANDIDATE INSIGHT &amp; FIT VERDICT</strong>
+                    <span data-thread-a>96% Match · B2B SaaS design systems (7 yrs). Strong portfolio alignment across enterprise workflows. No requirement gaps flagged — ready for client submission.</span>
+                  </div>
+                </div>
+                <div class="acts">
+                  <span class="mono" style="font-size:0.76rem;color:var(--muted);">Select a candidate to inspect AI evaluation</span>
+                  <button type="button" class="btn btn--white btn--sm" data-modal-open="demo">Submit Shortlist</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 3 ATMOSPHERIC STAT CARDS (Relay pattern) -->
+    <section class="section" id="delivery">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>More Roles. Same Team. Faster Delivery.</h2>
+          <p>Recruitment agencies grow by winning more mandates, but every new role adds screening, coordination, follow-ups, and delivery pressure.</p>
+          <p>HireOne helps reduce that operational load, so your recruiters can handle more active jobs and focus on work that drives placements.</p>
+        </div>
+
+        <div class="stat-cards">
+          <article class="stat-card">
+            <strong>Lower time-to-shortlist</strong>
+            <p>Identify matching talent immediately instead of reading unaligned resumes.</p>
+            <div class="stat-panel">
+              <div class="d-pane">
+                <span style="color:var(--muted);">Screening split</span>
+                <div class="d-split"><i style="width:76%;background:var(--mint);"></i><i style="width:24%;background:var(--accent);"></i></div>
+                <div class="d-times"><span>Shortlisted</span><b>Top 3</b><span>Screened</span><b>142</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <strong>Higher recruiter capacity</strong>
+            <p>Handle more active jobs without increasing recruiter workload.</p>
+            <div class="stat-panel">
+              <div class="d-pane">
+                <span style="color:var(--muted);">Active mandates</span>
+                <div class="d-times" style="margin-top:8px;">
+                  <span>Mandate #418</span><b style="color:var(--mint);">Ready</b>
+                  <span>Mandate #419</span><b>Screening</b>
+                  <span>Mandate #420</span><b>Interviews</b>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <strong>Faster client submissions &amp; more placement opportunities</strong>
+            <p>Deliver stronger shortlists to clients earlier.</p>
+            <div class="stat-panel">
+              <div class="d-pane">
+                <span style="color:var(--muted);">Submission velocity</span>
+                <div class="d-times" style="margin-top:8px;">
+                  <span>Validated profiles</span><b>3 sent</b>
+                  <span>Scheduled</span><b style="color:var(--accent);">In progress</b>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INVERTED LIGHT DAYLIGHT BREAK -->
+    <section class="section section--light" id="screening">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Your recruiters shouldn't spend hours reviewing profiles that were never going to make the shortlist.</h2>
+          <p>HireOne helps identify relevant candidates earlier, prioritize stronger matches, and move qualified talent forward faster.</p>
+        </div>
+
+        <div class="light-cols">
+          <article class="light-tile">
+            <h3>AI Screening</h3>
+            <p>Evaluate candidates against job requirements at scale.</p>
+          </article>
+          <article class="light-tile">
+            <h3>Candidate Ranking</h3>
+            <p>Surface the profiles that deserve recruiter attention first.</p>
+          </article>
+          <article class="light-tile">
+            <h3>Candidate Insights</h3>
+            <p>Understand candidate fit, strengths, and gaps before making contact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4A & 4B: PRODUCTIVITY + WORKFLOW -->
+    <section class="section" id="workflow">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>Improve Recruiter Productivity Without Adding Headcount</h2>
+          <p>When recruitment volume grows, hiring more recruiters shouldn't be your only option. HireOne helps your existing team manage more work by reducing repetitive hiring tasks. That means more recruiter time for:</p>
+        </div>
+
+        <div class="obs-steps" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:84px;">
+          <div class="obs-step"><span>01</span><h3>Candidate engagement</h3></div>
+          <div class="obs-step"><span>02</span><h3>Client management</h3></div>
+          <div class="obs-step"><span>03</span><h3>Business development</h3></div>
+          <div class="obs-step"><span>04</span><h3>Placements</h3></div>
+        </div>
+
+        <div class="s-head">
+          <h2>Move From Job Requirement to Client Submission Faster</h2>
+        </div>
+
+        <ol class="obs-steps">
+          <li class="obs-step"><span>STEP 01</span><h3>Create the role</h3><p>Define the client's requirements.</p></li>
+          <li class="obs-step"><span>STEP 02</span><h3>Screen candidates</h3><p>Let AI evaluate and prioritize applicants.</p></li>
+          <li class="obs-step"><span>STEP 03</span><h3>Validate the shortlist</h3><p>Recruiters review the strongest profiles.</p></li>
+          <li class="obs-step"><span>STEP 04</span><h3>Interview &amp; schedule</h3><p>Move qualified candidates forward without unnecessary delays.</p></li>
+          <li class="obs-step"><span>STEP 05</span><h3>Submit faster</h3><p>Get the right candidates in front of clients earlier.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4C: INTERACTIVE HUB ARCHITECTURE -->
+    <section class="section" id="workspace" style="border-top:1px solid var(--line);">
+      <div class="wrap">
+        <div class="s-head">
+          <h2>One Workspace for Recruitment Delivery</h2>
+          <p>Bring the key parts of your recruitment workflow together. Less switching between tools. More control over your recruitment pipeline.</p>
+        </div>
+
+        <div class="hub-layout" data-hub>
+          <div class="hub-diagram">
+            <div class="mono" style="font-size:0.74rem;color:var(--accent);margin-bottom:14px;">HIREONE CORE · 7 CONNECTED MODULES</div>
+            <div class="hub-grid" role="tablist" aria-label="Workspace modules">
+              <button type="button" class="hub-node" role="tab" aria-selected="true" data-mod="applications"><span>Applications</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="ai-screening"><span>AI Screening</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="candidate-ranking"><span>Candidate Ranking</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="video-screening"><span>Video Screening</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="interview-scheduling"><span>Interview Scheduling</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="candidate-communication"><span>Candidate Communication</span><span class="hub-dot"></span></button>
+              <button type="button" class="hub-node" role="tab" aria-selected="false" data-mod="recruitment-analytics" style="grid-column:1 / -1;"><span>Recruitment Analytics</span><span class="hub-dot"></span></button>
+            </div>
+          </div>
+
+          <div class="hub-readout" role="tabpanel" aria-live="polite">
+            <span class="mono" style="font-size:0.74rem;color:var(--mint);">ACTIVE MODULE</span>
+            <h3 data-mod-title>Applications</h3>
+            <p data-mod-desc>Capture, organize, and track every applicant across active roles in a single structured intake stream.</p>
+            <div class="hub-cards" data-mod-cards>
+              <div class="hub-card"><strong>Centralized intake</strong><span>All channels feed directly into one role pipeline.</span></div>
+              <div class="hub-card"><strong>Zero manual sorting</strong><span>Profiles are structured automatically as they arrive.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GIANT OBSIDIAN CLOSE + FOOTER -->
+  <footer class="closing-obs">
+    <div class="wrap">
+      <div class="closing-obs__cta">
+        <h2>Scale Your Agency Without Scaling the Workload</h2>
+        <p>More clients should create more revenue, not more operational complexity. Give your recruiters the tools to move faster, work smarter, and deliver better candidate shortlists.</p>
+        <p style="color:var(--mint);font-weight:500;">More capacity. Faster submissions. More placements.</p>
+        <div class="btn-row" style="justify-content:flex-start;margin-top:24px;">
+          <button type="button" class="btn btn--white btn--lg" data-modal-open="demo">Book a Demo</button>
+          <button type="button" class="btn btn--ghost btn--lg" data-modal-open="trial">Start for Free</button>
+        </div>
+      </div>
+
+      <div class="obs-footer">
+        <div>
+          <a href="index.html" class="obs-logo" style="margin-bottom:10px;"><span class="obs-ring" aria-hidden="true"></span><span>HireOne</span></a>
+          <p style="font-size:0.86rem;">AI-powered recruitment software for agencies and talent teams.</p>
+        </div>
+        <div>
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="index.html">For Recruitment Agencies</a></li>
+            <li><a href="in-house.html">For HR &amp; Talent Teams</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#screening">Screening</a></li>
+            <li><a href="#workspace">Workspace</a></li>
+            <li><a href="#workflow">Workflow</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Directions</h4>
+          <ul>
+            <li><a href="../index.html">← Compare All 3 Directions</a></li>
+            <li><a href="../direction-1-wrk-precision/index.html">Direction 1 · Collage</a></li>
+            <li><a href="../direction-2-verixa-editorial/index.html">Direction 2 · Editorial</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="obs-legal">
+        <span>&copy; 2026 HireOne</span>
+        <span>Photograph: Dietmar Rabich (CC BY-SA 4.0), via Wikimedia Commons</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="cta-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close modal">✕</button>
+      <h2 id="modal-title" style="font-size:1.45rem;margin-bottom:6px;">Book a Demo</h2>
+      <p id="modal-sub" style="font-size:0.9rem;">See how HireOne helps your team shortlist and submit faster.</p>
+      <form class="form-grid" id="cta-form">
+        <div class="form-field"><label for="lead-name">Full name</label><input id="lead-name" type="text" placeholder="Alex Morgan" required></div>
+        <div class="form-field"><label for="lead-email">Work email</label><input id="lead-email" type="email" placeholder="alex@agency.com" required></div>
+        <div class="form-field"><label for="lead-team">Team type</label><select id="lead-team"><option value="Recruitment Agency" selected>Recruitment Agency</option><option value="In-House HR / Talent Acquisition">In-House HR / Talent Acquisition</option></select></div>
+        <button type="submit" class="btn btn--white btn--lg" id="modal-submit-btn">Book a Demo</button>
+      </form>
+      <div class="modal-success" id="modal-success" role="status">
+        <strong id="modal-success-title">Request received</strong>
+        <span id="modal-success-body">We will reach out shortly to schedule your walkthrough.</span>
+        <button type="button" class="btn btn--ghost btn--sm" data-modal-close style="align-self:flex-start;">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
